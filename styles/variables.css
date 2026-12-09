@@ -18,3 +18,13 @@
   --title-shadow-color: #ff0070;
   --rec-display: block;
 }
+
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --content-spacing: 60px;
+    --content-gap: 80px;
+    --gallery-gap: 20px;
+    --large-title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
