@@ -1,4 +1,20 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+/* Основная тема — тёмная. Размеры сначала заданы для мобильного экрана. */
+:root {
+  --font-family: 'IBM Plex mono', monospace;
+  --font-size: 18px;
+  --page-padding: 10px;
+  --content-spacing: 40px;
+  --content-gap: 50px;
+  --gallery-gap: 10px;
+  --large-title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --background-color: #000028;
+  --background-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --heading-color: #db00ff;
+  --highlight-text-color: #000028;
+  --decoration-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 0.4);
+  --title-shadow-color: #ff0070;
+  --rec-display: block;
+}
