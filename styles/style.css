@@ -233,7 +233,7 @@
     grid-column: 2 / -1;
   }
 
-  .content-section_type_columns .content-section__articles {
+  .content-section_type_factors .content-section__articles {
     grid-column: 1 / -1;
   }
 
@@ -286,7 +286,7 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .content-section_type_columns .content-section__articles {
+  .content-section_type_factors .content-section__articles {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
